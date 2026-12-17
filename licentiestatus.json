@@ -1,4 +1,4 @@
 {
- "body": "{\"v\":1,\"seq\":11,\"issuedAt\":\"2026-12-05T14:54:59.427Z\",\"revoked\":[\"c8532151bf4c3df6\"]}",
- "sig": "n2Bo+JdOeLFWaeG28E+L6eb8FnlrzJ4Iq3tz6B+KqGn2DL6x3ARaCjEL4VIKTFEoN1ecfN9mVw6ej2UzUJG7Bw=="
+ "body": "{\"v\":1,\"seq\":12,\"issuedAt\":\"2026-12-17T21:09:43.075Z\",\"revoked\":[\"c8532151bf4c3df6\",\"dbe3ebdf5970d7ce\"]}",
+ "sig": "8lK6Xa66RUynGjvXW4I5fs783sgh1CTsj+bc9CErQsPnTYEGgGc9f9Ql3eo45MQpJvFvEnmZySSlngcs+o/pCA=="
 }
